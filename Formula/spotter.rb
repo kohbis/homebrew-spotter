@@ -3,16 +3,16 @@
 class Spotter < Formula
   desc "AWS EC2 Spot Instance Advisor CLI Tool"
   homepage "https://github.com/kohbis/spotter"
-  version "v0.1.6"
+  version "v0.1.8"
 
   on_macos do
     url "https://github.com/kohbis/spotter/releases/download/#{version}/spotter-macos.tar.gz"
-    sha256 "53e05f64a0ad748e6685c60a6806ab81ecda47ea1170ecc1bc9ca3f5893e310c" # macos
+    sha256 "959160af7d240d33c27ae04d81ea575aa59a08aefffac14d1e04a4400d0c9074" # macos
   end
 
   on_linux do
     url "https://github.com/kohbis/spotter/releases/download/#{version}/spotter-linux.tar.gz"
-    sha256 "cd30a16be918f465d7d43384336efe9365d89447869255b88a3e533124461038" # linux
+    sha256 "5ca35fc108363347a26c3d398fda6f6365cce27023429ec867be68ecde18a18e" # linux
   end
 
   def install
